@@ -1,5 +1,7 @@
 # Directory Weight
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=go-dir-weight)**
+
 Показывает, какие подпапки занимают место. Размеры суммируются по папкам первого уровня, даже если файлы лежат глубже.
 
 [Открыть демо](https://mainstarkov.github.io/go-dir-weight/)
